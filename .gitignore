@@ -1,0 +1,9 @@
+# Ignore everything
+*
+
+# But do not ignore these files:
+!.gitignore
+!summarize.py
+
+# Ignore virtual environments
+venv/
