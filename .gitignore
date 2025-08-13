@@ -4,6 +4,7 @@
 # But do not ignore these files:
 !.gitignore
 !summarize.py
+!requirements.txt
 
 # Ignore virtual environments
 venv/

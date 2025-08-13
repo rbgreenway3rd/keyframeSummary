@@ -1,0 +1,10 @@
+opencv-python
+numpy
+scenedetect
+keras
+scikit-learn
+torch
+Pillow
+transformers
+python-dotenv
+openai
